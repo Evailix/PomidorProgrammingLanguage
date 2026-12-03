@@ -1,0 +1,63 @@
+}--------{
+}======={
+hp∩hero ("print")
+100 + 20 ("add") = hp∩hero
+
+hp∩dummy ("print")
+50 ("hurt∩target∩hero")
+dummy ("set") = target∩hero
+
+title∩weapon∩dummy ("print")
+bow ("set") = weapon∩dummy
+Weapon title=Bow ("new") = bow
+
+power ("print")
+damage∩weapon∩hero 10 ("total∩hero") = power
+
+damage∩sword ("print")
+damage∩weapon∩hero + 15 ("calc") = damage∩weapon∩hero
+("describe∩weapon∩hero")
+
+hp∩dummy ("print")
+hp∩hero ("get") = hp∩dummy
+current_hp ("print")
+hp∩hero ("get") = current_hp
+
+30 ("hurt∩hero")
+("speak∩dummy")
+("speak∩hero")
+
+Entity ("new") = dummy
+Knight name=Arthur weapon=sword ("new") = hero
+Weapon title="Long Sword" damage=25 ("new") = sword
+
+    150 ("set") = hp
+:Hero Knight ("class")
+
+        base + bonus ("calc") = result
+    :base bonus total ("def")
+
+        For glory! ("print")
+        name∩self ("print")
+    :speak ("def")
+
+    Weapon ("new") = weapon
+:Entity Hero ("class")
+
+        ... ("print")
+    :speak ("def")
+
+        hp∩self - amount ("sub") = hp∩self
+    :amount hurt ("def")
+
+    Nobody ("set") = name
+    100 ("set") = hp
+Entity ("class")
+
+        title∩self ("print")
+        damage∩self ("print")
+    :describe ("def")
+
+    5 ("set") = damage
+    Fists ("set") = title
+Weapon ("class")
