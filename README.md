@@ -2,8 +2,6 @@
 
 **Learn Pomidor, become a Senior Pomidor.** Read bottom to top. Ripeness not guaranteed.
 
-> This project was developed by AI and is purely for fun.
-
 Pomidor is a tiny interpreted language written in Python. Programs run **from bottom to top**, and `("add")` trusts the sum table at the start of the file more than it trusts math.
 
 ## Features
