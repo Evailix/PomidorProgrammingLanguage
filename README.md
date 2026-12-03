@@ -62,7 +62,7 @@ For glory!
 
 ## Documentation
 
-See the [full documentation](DOCUMENTATION_EN.md).
+See the [full documentation](DOCUMENTATION.md).
 
 ## License
 
